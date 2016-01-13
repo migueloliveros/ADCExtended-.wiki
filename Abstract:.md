@@ -1,2 +1,3 @@
-ADCExtended-Analogue Digital Convertor Extended, 
+ADCExtended-Analogue Digital Convertor Extended
+ 
 [induces calm].
